@@ -1,0 +1,12 @@
+body { margin: 0; background: #fff; color: #14213d; font: 17px/1.6 system-ui, sans-serif; overflow-wrap: break-word; }
+header, main { max-width: 680px; margin: 0 auto; padding: 16px 20px; }
+header { display: flex; flex-wrap: wrap; gap: 4px 24px; align-items: center; justify-content: space-between; }
+.brand { font-size: 20px; }
+nav { display: flex; flex-wrap: wrap; gap: 0 18px; }
+nav a { padding: 8px 0; }
+a { color: #1d4ed8; }
+[aria-current] { color: inherit; font-weight: 700; text-decoration: none; }
+main { padding-bottom: 64px; }
+h1 { font-size: 30px; line-height: 1.2; }
+h2 { font-size: 20px; margin: 32px 0 8px; }
+p { margin: 0 0 12px; }
